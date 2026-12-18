@@ -3749,7 +3749,7 @@ const BOARD = (() => {
     navigator.share({ files: [shareFile], text }).catch(() => { /* 閉じた */ });
   });
   $('bFollow').onclick = () => window.open(FOLLOW_URL, '_blank');
-  // 他のゲーム（ゆるゲー紹介屋さんの別作品）への入口：にゃんこリバーシ
+  // 他のゲーム（ボドゲ紹介屋さんの別作品）への入口：にゃんこリバーシ
   const OTHER_URL = 'https://apps.apple.com/app/id6842565997'; // にゃんこリバーシ（App Store、アプリID 6842565997）
   $('bOther').onclick = () => window.open(OTHER_URL, '_blank');
   if (!APP) { $('mapGo').textContent = tr('📱 アプリ版で挑戦できる'); $('mapGo').style.fontSize = '15px'; $('mapGo').style.width = '250px'; }
